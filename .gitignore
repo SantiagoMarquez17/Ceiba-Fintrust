@@ -1,0 +1,7 @@
+.venv/
+.env
+credentials/
+local/
+*.json
+__pycache__/
+*.pyc
